@@ -1,0 +1,9 @@
+packages:
+  - 'comic-service'
+  - 'comic-admin'
+  - 'comic-native'
+allowBuilds:
+  '@parcel/watcher': true
+  '@scarf/scarf': true
+  bcrypt: true
+  esbuild: true

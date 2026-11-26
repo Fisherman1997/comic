@@ -1,0 +1,20 @@
+# Dependencies / build output (each sub-project has its own gitignore too)
+node_modules/
+dist/
+build/
+coverage/
+
+# Admin SPA 产物（pnpm package:release / sync:admin 生成）
+comic-service/public/admin/
+
+# Local assistant workspace data
+.workbuddy/
+
+# Environment files
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
